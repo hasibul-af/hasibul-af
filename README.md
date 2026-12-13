@@ -1,61 +1,63 @@
-## Hey There 👋
-
-<img align="right" alt="GIF" src="https://raw.githubusercontent.com/arafathussendev/arafathussendev/main/images/coding.gif" width="400" height="auto" />
-
-## I'M HASIBUL HASAN
-Learning Web Development
-
-- ✍ You can find my projects here [Portfolio](https://hasibul-af.com)
-- 🔭 I'm currently focusing on my Learning
-- 🌱 I’m currently learning HTML/CSS/JS/React
-- 👯 I’m looking to collaborate on open source
-- 🤔 I'm looking for Learning.
-- 💬 Ask me about ... Anything
-
-[![](https://visitcount.itsvg.in/api?id=hasibul-af&icon=0&color=0)](https://visitcount.itsvg.in)
-
-</center>
-</a>
-
-## Disclaimer
-
-I am [**HASIBUL HASAN**](https://hasibul-af.com), Jr. Web Developer from Rajshahi, Bangladesh. 
-
-Want to know more about me ? [**Check out my Portfolio.**](https://hasibul-af.com)
-
-- 📚 Currently I am focusing on [**Learner**](https://hasibul-af.com).
-
-<br/>
-
-## 🤔  About Me
-<br>
-
-I am [**HASIBUL HASAN**](https://hasibul-af.com). Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s
-<br/>
-<br/>
-
-## 🌐 Find Me On Socials:
-[![hasibul.af](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/hasibul.af) 
-[![hasibul.af](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/hasibul.af) 
-[![hasibul-af](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/in/hasibul-af) 
-<br />
-<br />
-
-### Languages and Tools:
-
-[<img align="left" alt="Visual Studio Code" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/visual-studio-code/visual-studio-code.png" />](#)
-[<img align="left" alt="HTML5" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/html/html.png" />](#)
-[<img align="left" alt="CSS3" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/css/css.png" />](#)
-[<img align="left" alt="Tailwind" width="26px" src="https://raw.githubusercontent.com/github/explore/882462b8ecc337fd9c9b2572bc463a1cbc88fb6a/topics/tailwind/tailwind.png" />](#)
-[<img align="left" alt="JavaScript" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/javascript/javascript.png" />](#)
-[<img align="left" alt="Bootstrap" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/bootstrap/bootstrap.png" />](#)
-[<img align="left" alt="wordpress" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/wordpress/wordpress.png" />](#)
-<br />
-<br />
-## 
-
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=hasibul-af&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false&order=2" height="150" alt="languages graph"  />
+
+# Hi there, I'm Hasibul Hasan 👋
+
+**Aspiring Web Developer (Learning) · Python Telegram Bots & Automation · SEO & Paid Ads**  
+🏢 [Advarten Inc.](https://advarten.com) · 📍 Rajshahi, Bangladesh · 🌐 [hasib-af.com](https://hasib-af.com)
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-hasib--af.com-0A66C2?style=for-the-badge&logo=google-chrome&logoColor=white)](https://hasib-af.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-hasibul--af-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/hasibul-af)
+[![Facebook](https://img.shields.io/badge/Facebook-hasibul.af-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://facebook.com/hasibul.af)
+[![Instagram](https://img.shields.io/badge/Instagram-hasibul.af-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/hasibul.af)
+
 </div>
 
 ---
+
+### 👨‍💻 About Me
+
+> *"Engineering is my passion & computer is my love."*
+
+I'm **Hasibul Hasan** from **Rajshahi, Bangladesh**, working with **[Advarten Inc.](https://advarten.com)** and currently learning modern web development. I enjoy building practical websites, custom Python Telegram bots, automation tools, and data-driven ad & SEO systems.
+
+- 🌱 Currently learning **HTML, CSS, JavaScript, React & Next.js**
+- 🔭 Building & experimenting with **Websites, Python Telegram Bots & Automation Tools**
+- 📈 Working on **Google Ads, Meta Ads, Technical SEO, GA4 & Google Tag Manager**
+- 👯 Looking to learn and collaborate on open-source projects
+- 💬 Ask me about **Web Design, Python Bots, Automation, or Digital Marketing**
+
+---
+
+### 🚀 What I Work On & Learn
+
+- **Web Design & Development:** Responsive websites, e-commerce storefronts, landing pages, and web utilities
+- **Telegram Bots:** Custom Python bots with database integration, multi-provider workflows, and automated notifications
+- **Automation & Desktop Tools:** CLI & GUI automation suites, browser/workflow utilities, and automated video/media processing tools
+- **Growth & Analytics:** High-ROAS Google & Meta Ad funnels, technical/on-page SEO, and server-side conversion tracking
+
+---
+
+### 🛠️ Tech Stack & Tools
+
+<div align="center">
+
+![Tech Stack](https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,bootstrap,prisma,python,sqlite,wordpress,vscode,git,github)
+
+</div>
+
+---
+
+### 📊 GitHub Stats
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=hasibul-af&show_icons=true&theme=tokyonight&hide_border=true" alt="Hasibul's GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hasibul-af&layout=compact&langs_count=6&theme=tokyonight&hide_border=true" alt="Top Languages" />
+
+</div>
+
+---
+
+<div align="center">
+  <sub>⭐️ Thanks for visiting! Check out my pinned repositories below or visit <a href="https://hasib-af.com">hasib-af.com</a>.</sub>
+</div>
