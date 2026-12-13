@@ -3,7 +3,7 @@
 # Hi there, I'm Hasibul Hasan 👋
 
 **Aspiring Web Developer (Learning) · Python Telegram Bots & Automation · SEO & Paid Ads**  
-🏢 [Advarten Inc.](https://advarten.com) · 📍 Rajshahi, Bangladesh · 🌐 [hasib-af.com](https://hasib-af.com)
+📍 Rajshahi, Bangladesh · 🌐 [hasib-af.com](https://hasib-af.com)
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-hasib--af.com-0A66C2?style=for-the-badge&logo=google-chrome&logoColor=white)](https://hasib-af.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-hasibul--af-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/hasibul-af)
@@ -20,7 +20,7 @@
 
 > *"Engineering is my passion & computer is my love."*
 
-I'm **Hasibul Hasan** from **Rajshahi, Bangladesh**, working with **[Advarten Inc.](https://advarten.com)** and currently learning modern web development. I enjoy building practical websites, custom Python Telegram bots, automation tools, and data-driven ad & SEO systems.
+I'm **Hasibul Hasan** from **Rajshahi, Bangladesh**, currently learning modern web development. I enjoy building practical websites, custom Python Telegram bots, automation tools, and data-driven ad & SEO systems.
 
 - 🌱 Currently learning **HTML, CSS, JavaScript, React & Next.js**
 - 🔭 Building & experimenting with **Websites, Python Telegram Bots & Automation Tools**
