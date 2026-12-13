@@ -16,6 +16,8 @@
 
 ### 👨‍💻 About Me
 
+<img align="right" alt="Coding" width="340" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" />
+
 > *"Engineering is my passion & computer is my love."*
 
 I'm **Hasibul Hasan** from **Rajshahi, Bangladesh**, working with **[Advarten Inc.](https://advarten.com)** and currently learning modern web development. I enjoy building practical websites, custom Python Telegram bots, automation tools, and data-driven ad & SEO systems.
@@ -25,6 +27,8 @@ I'm **Hasibul Hasan** from **Rajshahi, Bangladesh**, working with **[Advarten In
 - 📈 Working on **Google Ads, Meta Ads, Technical SEO, GA4 & Google Tag Manager**
 - 👯 Looking to learn and collaborate on open-source projects
 - 💬 Ask me about **Web Design, Python Bots, Automation, or Digital Marketing**
+
+<br clear="right" />
 
 ---
 
