@@ -5,11 +5,6 @@
 **Aspiring Web Developer (Learning) · Python Telegram Bots & Automation · SEO & Paid Ads**  
 📍 Rajshahi, Bangladesh · 🌐 [hasib-af.com](https://hasib-af.com)
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-hasib--af.com-0A66C2?style=for-the-badge&logo=google-chrome&logoColor=white)](https://hasib-af.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-hasibul--af-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/hasibul-af)
-[![Facebook](https://img.shields.io/badge/Facebook-hasibul.af-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://facebook.com/hasibul.af)
-[![Instagram](https://img.shields.io/badge/Instagram-hasibul.af-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/hasibul.af)
-
 </div>
 
 ---
@@ -29,6 +24,20 @@ I'm **Hasibul Hasan** from **Rajshahi, Bangladesh**, currently learning modern w
 - 💬 Ask me about **Web Design, Python Bots, Automation, or Digital Marketing**
 
 <br clear="right" />
+
+---
+
+### 🌐 Connect With Me
+
+<div align="center">
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-hasib--af.com-0A66C2?style=for-the-badge&logo=google-chrome&logoColor=white)](https://hasib-af.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-hasibul--af-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/hasibul-af)
+[![Facebook](https://img.shields.io/badge/Facebook-hasibul.af-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://facebook.com/hasibul.af)
+[![Instagram](https://img.shields.io/badge/Instagram-hasibul.af-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/hasibul.af)
+[![GitHub](https://img.shields.io/badge/GitHub-hasibul--af-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hasibul-af)
+
+</div>
 
 ---
 
